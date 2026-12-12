@@ -343,8 +343,15 @@
     font-size:clamp(.55rem,2.2vw,.98rem);
     line-height:1.45;
   }
-  .button{display:none;}
+  /* Footer navigation remains visible on portrait mobile. */
 }
+
+
+    /* Catalogue entries without public photography or artwork pages */
+    .catalogue-item--unreleased::before{content:"";display:block;grid-column:1;grid-row:1;}
+    @media (max-width:1100px){
+      .catalogue-item--unreleased::before{display:none;}
+    }
 
 </style>
 </head>
@@ -387,7 +394,7 @@
 
         <section class="intro" aria-label="Catalogue introduction">
           <h2>A permanent record of the works.</h2>
-          <p>The Brickasso<span class="reg">®</span> Catalogue records official artworks in chronological order. Each completed work receives one BRK number and occupies a permanent place in the documented Brickasso<span class="reg">®</span> body of work.</p>
+          <p>The Brickasso<span class="reg">®</span> Catalogue follows the permanent BRK Registry order. Completed originals and explicitly planned projects have distinct entries; numbers are never reassigned.</p>
         </section>
 
         <section class="principles" aria-label="Catalogue principles">
@@ -433,7 +440,7 @@
             <figure class="work-thumb"><img src="./brk04-black-horse.webp" alt="Black Horse, BRK-04" loading="lazy" width="600" height="450" /></figure>
             <div class="brk">BRK-04</div>
             <div class="work-title"><h3>Black Horse</h3><p>2025</p></div>
-            <div class="tech"><div><span>Dimensions</span><strong>116 × 108 cm</strong></div><div><span>Elements</span><strong>17,622 LEGO® elements</strong></div></div>
+            <div class="tech"><div><span>Dimensions</span><strong>Approx. 132 × 124 cm</strong></div><div><span>Elements</span><strong>17,622 LEGO® elements</strong></div></div>
             <div class="status"><span class="pill">Registered</span><a class="text-link" href="black-horse.html">View Artwork</a></div>
           </article>
 
@@ -457,7 +464,7 @@
             <figure class="work-thumb"><img src="./brk07-the-infinite.webp" alt="The Infinite, BRK-07" loading="lazy" width="600" height="450" /></figure>
             <div class="brk">BRK-07</div>
             <div class="work-title"><h3>The Infinite</h3><p>2026</p></div>
-            <div class="tech"><div><span>Dimensions</span><strong>87 × 125.5 cm</strong></div><div><span>Elements</span><strong>18,750 LEGO® elements</strong></div></div>
+            <div class="tech"><div><span>Dimensions</span><strong>130 × 140 cm</strong></div><div><span>Elements</span><strong>18,750 LEGO® elements</strong></div></div>
             <div class="status"><span class="pill">Registered</span><a class="text-link" href="the-infinite.html">View Artwork</a></div>
           </article>
 
@@ -473,7 +480,7 @@
             <figure class="work-thumb"><img src="./brk09-the-legend.webp" alt="The Legend, BRK-09" loading="lazy" width="600" height="450" /></figure>
             <div class="brk">BRK-09</div>
             <div class="work-title"><h3>The Legend</h3><p>2026</p></div>
-            <div class="tech"><div><span>Dimensions</span><strong>87 × 126 cm</strong></div><div><span>Elements</span><strong>16,540 LEGO® elements</strong></div></div>
+            <div class="tech"><div><span>Dimensions</span><strong>Approx. 146 × 106 cm</strong></div><div><span>Elements</span><strong>16,540 LEGO® elements</strong></div></div>
             <div class="status"><span class="pill">Registered</span><a class="text-link" href="piersic.html">View Artwork</a></div>
           </article>
 
@@ -481,16 +488,15 @@
             <figure class="work-thumb"><img src="./brk10-the-perfection.webp" alt="The Perfection, BRK-10" loading="lazy" width="600" height="450" /></figure>
             <div class="brk">BRK-10</div>
             <div class="work-title"><h3>The Perfection</h3><p>2026</p></div>
-            <div class="tech"><div><span>Dimensions</span><strong>210 × 135 cm</strong></div><div><span>Elements</span><strong>Approximately 50,000 LEGO® elements</strong></div></div>
+            <div class="tech"><div><span>Dimensions</span><strong>218 × 138 cm</strong></div><div><span>Elements</span><strong>Approximately 50,000 LEGO® elements</strong></div></div>
             <div class="status"><span class="pill">Registered</span><a class="text-link" href="comaneci.html">View Artwork</a></div>
           </article>
 
-          <article class="catalogue-item">
-            <figure class="work-thumb"><img src="./brk11-self-portrait.webp" alt="Self Portrait, BRK-11" loading="lazy" width="600" height="450" /></figure>
+          <article class="catalogue-item catalogue-item--unreleased">
             <div class="brk">BRK-11</div>
             <div class="work-title"><h3>Self Portrait</h3><p>Planned</p></div>
             <div class="tech"><div><span>Dimensions</span><strong>Not published</strong></div><div><span>Elements</span><strong>Not published</strong></div></div>
-            <div class="status"><span class="pill">Not Created</span><a class="text-link" href="contact.html">Request Info</a></div>
+            <div class="status"><span class="pill">Planned</span></div>
           </article>
 
            <article class="catalogue-item">
@@ -513,15 +519,15 @@
             <figure class="work-thumb"><img src="./brk14-kosmos.webp" alt="Kosmos, BRK-14" loading="lazy" width="600" height="450" /></figure>
             <div class="brk">BRK-14</div>
             <div class="work-title"><h3>Kosmos</h3><p>2026</p></div>
-            <div class="tech"><div><span>Dimensions</span><strong>100 × 125 cm</strong></div><div><span>Elements</span><strong>19,826 LEGO® elements</strong></div></div>
+            <div class="tech"><div><span>Dimensions</span><strong>120 × 100 cm</strong></div><div><span>Elements</span><strong>19,826 LEGO® elements</strong></div></div>
             <div class="status"><span class="pill">Registered</span><a class="text-link" href="kosmos.html">View Artwork</a></div>
           </article>
 
           <article class="catalogue-item">
-            <figure class="work-thumb"><img src="./brk15-the-sneaker.webp" alt="Brickasso No. 15, BRK-15" loading="lazy" width="600" height="450" /></figure>
+            <figure class="work-thumb"><img src="./brk15-the-sneaker.webp" alt="The Sneaker, BRK-15" loading="lazy" width="600" height="450" /></figure>
             <div class="brk">BRK-15</div>
-            <div class="work-title"><h3>Brickasso No. 15</h3><p>2026</p></div>
-            <div class="tech"><div><span>Dimensions</span><strong>131,5 x 93 cm</strong></div><div><span>Elements</span><strong>17,644 LEGO® elements</strong></div></div>
+            <div class="work-title"><h3>The Sneaker</h3><p>2026</p></div>
+            <div class="tech"><div><span>Dimensions</span><strong>Approx. 100 × 100 cm</strong></div><div><span>Elements</span><strong>17,644 LEGO® elements</strong></div></div>
             <div class="status"><span class="pill">Registered</span><a class="text-link" href="brk-15.html">View Artwork</a></div>
           </article>
 
@@ -529,15 +535,36 @@
             <figure class="work-thumb"><img src="./brk16-911-turbo-s.webp" alt="911 Turbo S, BRK-16" loading="lazy" width="600" height="450" /></figure>
             <div class="brk">BRK-16</div>
             <div class="work-title"><h3>911 Turbo S</h3><p>2026</p></div>
-            <div class="tech"><div><span>Dimensions</span><strong>87 × 144.7 cm</strong></div><div><span>Elements</span><strong>21,358 LEGO® elements</strong></div></div>
+            <div class="tech"><div><span>Dimensions</span><strong>131.5 × 93 cm</strong></div><div><span>Elements</span><strong>21,358 LEGO® elements</strong></div></div>
             <div class="status"><span class="pill">Registered</span><a class="text-link" href="911-turbo-s.html">View Artwork</a></div>
+          </article>
+
+          <article class="catalogue-item catalogue-item--unreleased">
+            <div class="brk">BRK-18</div>
+            <div class="work-title"><h3>Acura NSX</h3><p>In progress</p></div>
+            <div class="tech"><div><span>Dimensions</span><strong>To be documented</strong></div><div><span>Elements</span><strong>To be documented</strong></div></div>
+            <div class="status"><span class="pill">In Progress</span></div>
+          </article>
+
+          <article class="catalogue-item catalogue-item--unreleased">
+            <div class="brk">BRK-20</div>
+            <div class="work-title"><h3>Breitling</h3><p>In progress</p></div>
+            <div class="tech"><div><span>Dimensions</span><strong>To be documented</strong></div><div><span>Elements</span><strong>To be documented</strong></div></div>
+            <div class="status"><span class="pill">In Progress</span></div>
+          </article>
+
+          <article class="catalogue-item catalogue-item--unreleased">
+            <div class="brk">BRK-24</div>
+            <div class="work-title"><h3>Private Portrait</h3><p>Private commission</p></div>
+            <div class="tech"><div><span>Dimensions</span><strong>Not published</strong></div><div><span>Elements</span><strong>Not published</strong></div></div>
+            <div class="status"><span class="pill">In Progress</span></div>
           </article>
         </section>
 
         <section class="policy" aria-label="Catalogue policy">
           <div class="policy-box">
             <h2>Catalogue policy</h2>
-            <p>Each official Brickasso<span class="reg">®</span> artwork receives one permanent BRK number. Numbers are assigned chronologically, are not reused and remain part of the official record. Some technical information may remain unpublished until the artwork page is completed or publicly released.</p>
+            <p>Each official Brickasso<span class="reg">®</span> artwork receives one permanent BRK number. Numbers are permanent, are not reused and remain part of the official record, including reserved entries for planned artworks. Some technical information may remain unpublished until the artwork page is completed or publicly released.</p>
           </div>
         </section>
 
